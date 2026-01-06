@@ -17,6 +17,7 @@ jobs:
           zip -r disciplined-entrepreneurship.zip . \
             -x ".git/*" \
             -x ".github/*" \
+            -x ".claude/*" \
             -x ".gitignore" \
             -x "README.md" \
             -x "CLAUDE.md" \

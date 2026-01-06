@@ -15,17 +15,31 @@ This skill helps you systematically validate and develop your business idea by w
 
 ## Installation
 
-### Option 1: Clone to Skills Folder
+### Claude Code (CLI)
 
+**Personal skill** (available across all your projects):
 ```bash
 git clone https://github.com/mslavov/disciplined-entrepreneurship.git ~/.claude/skills/disciplined-entrepreneurship
 ```
 
-### Option 2: Download Release
+**Project skill** (shared with your team via git):
+```bash
+git clone https://github.com/mslavov/disciplined-entrepreneurship.git .claude/skills/disciplined-entrepreneurship
+```
 
-1. Go to [Releases](https://github.com/mslavov/disciplined-entrepreneurship/releases)
-2. Download the latest `.skill` file
-3. Place it in your Claude skills directory
+### Claude.ai & Claude Desktop App
+
+1. Download the latest `.skill` file from [Releases](https://github.com/mslavov/disciplined-entrepreneurship/releases)
+2. Go to **Settings > Capabilities**
+3. Upload the `.skill` file
+4. Toggle the skill on
+
+*Requires Pro, Max, Team, or Enterprise plan.*
+
+### Direct Download
+
+Get the latest release: [disciplined-entrepreneurship.skill](https://github.com/mslavov/disciplined-entrepreneurship/releases/latest)
+
 
 ## Usage
 
